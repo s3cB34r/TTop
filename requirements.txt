@@ -1,0 +1,5 @@
+# TTop intentionally uses the Python standard library only.
+# Optional richer process/network probing:
+#   pip install psutil
+# Optional Android battery integration uses the Termux:API package command:
+#   pkg install termux-api
